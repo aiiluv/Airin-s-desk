@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airin's desk</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Spotify Player di Kiri Atas -->
+  <aside class="sticky-spotify" aria-label="Now playing">
+    <iframe
+      data-testid="embed-iframe"
+      style="border-radius:12px"
+      src="https://open.spotify.com/embed/track/1b4EDa9QUbZEmORq0F3oLh?utm_source=generator&si=f15cca5cf2f64af5"
+      width="100%"
+      height="152"
+      frameBorder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </aside>
+
+  <!-- Navbar Fixed di Kanan Atas -->
+  <header class="navbar">
+    <nav class="nav-pills">
+      <a href="#about" class="pill pill-green">About</a>
+      <a href="#stuffs" class="pill pill-peach">Stuffs</a>
+      <a href="#fav" class="pill pill-green">fav</a>
+    </nav>
+  </header>
+
+  <!-- Section 1: Hero-->
+  <section id="home" class="full-section hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Airin’s desk</h1>
+        <p>not quite the clean one..</p>
+      </div>
+      
+      <!-- Gambar Kodok -->
+      <div class="frog-mascot">
+        <img src="assets/illustrations/cute-frog (1).png" alt="Kodok">
+      </div>
+    </div>
+    <!-- Meja Kayu-->
+    <div class="desk-surface"></div>
+  </section>
+
+  <!-- Section 2: About-->
+  <section id="about" class="full-section">
+    <div class="section-wrapper">
+      <div class="about-card">
+        <h2>About?</h2>
+        <p>This is personal website, things i have in my desk such as books, headphone, plushies..</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Stuffs-->
+  <section id="stuffs" class="full-section">
+    <div class="section-wrapper">
+      <h2 class="section-title">Stuffs</h2>
+      
+      <div class="stuff-buttons">
+        <button class="stuff-btn" data-category="books">
+          <img src="assets/images/book-icon.jpg" class="btn-icon">
+          <span>Books</span>
+        </button>
+
+        <button class="stuff-btn" data-category="music">
+          <img src="assets/images/headphone-icon.jpg" class="btn-icon">
+          <span>Music/shows</span>
+        </button>
+
+        <button class="stuff-btn" data-category="plushie">
+          <img src="assets/images/plushie-icon.jpg" class="btn-icon">
+          <span>Plushie</span>
+        </button>
+      </div>
+
+      <!-- Kotak Dashed Interaktif -->
+      <div class="stuff-display" id="stuff-display">
+        <p class="placeholder-text">(CLick one of those buttons! To see more)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: My Favorite!!-->
+  <section id="fav" class="full-section">
+    <div class="section-wrapper">
+      <h2 class="section-title align-left">My Favorite!!</h2>
+      
+      <div class="fav-grid">
+        <button type="button" class="fav-btn fav-large" data-fav="fav1" aria-label="Favorite 1">
+          <img src="assets/icons/fav1.jpeg" alt="Favorite 1">
+        </button>
+        <div class="fav-right-col">
+          <button type="button" class="fav-btn fav-small-beige" data-fav="fav2" aria-label="Favorite 2">
+            <img src="assets/icons/fav2.jpeg" alt="Favorite 2">
+          </button>
+          <button type="button" class="fav-btn fav-small-green" data-fav="fav3" aria-label="Favorite 3">
+            <img src="assets/icons/fav3.jpeg" alt="Favorite 3">
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popup / Modal saat tombol fav diklik -->
+  <div class="fav-modal-backdrop" id="favModal" aria-hidden="true">
+    <div class="fav-modal-card">
+      <button type="button" class="fav-modal-close" id="favModalClose" aria-label="Close">x</button>
+      <img id="favModalImg" src="" alt="">
+      <h3 id="favModalTitle"></h3>
+      <p id="favModalDesc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
